@@ -5,8 +5,8 @@ title: OpenSMTPD
 guidance: GUIDANCE.md
 options:
 - version: '7'
-  tag: 7-r21
-  digest: sha256:98578a51f998b59b658fdfdc3b0189e4a9532fb6f05be26c7a5be23566b60057
+  tag: 7-r22
+  digest: sha256:f244932bb5e2934c0c0fcbbffdd2831e06946028f44178c7d2bd5e3089caf11c
 endpoints:
 - name: opensmtpd
   ports:
